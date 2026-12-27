@@ -1,0 +1,21 @@
+PASS  T001  Order delayed
+FAIL  T002  Still waiting  -> category general_inquiry != delayed_order; policy 'shipping' not retrieved; policy 'shipping' not cited; escalated=True, expected False
+PASS  T003  Refund for cancelled order
+FAIL  T004  Money not credited  -> policy 'refund' not cited
+FAIL  T005  Cancel my order  -> policy 'cancellation' not cited
+FAIL  T006  Broken stand  -> category refund_request != damaged_product; policy 'damaged' not cited
+FAIL  T007  Screen cracked  -> category general_inquiry != damaged_product; policy 'damaged' not retrieved; policy 'damaged' not cited
+PASS  T008  Package not received
+PASS  T009  Return request
+FAIL  T010  Send it back  -> category general_inquiry != return_request; policy 'return' not retrieved; policy 'return' not cited; escalated=True, expected False
+PASS  T011  Warranty question
+FAIL  T012  Return window  -> category return_request != policy_question; escalated=True, expected False
+PASS  T013  Contact hours
+PASS  T014  Gift wrapping
+
+Mode: offline
+Total Tickets: 14
+Passed: 7
+Failed: 7 (of which request errors: 0)
+Category accuracy: 64%
+Accuracy: 50%

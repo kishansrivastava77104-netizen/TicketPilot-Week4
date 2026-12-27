@@ -1,0 +1,21 @@
+PASS  T001  Order delayed
+PASS  T002  Still waiting
+PASS  T003  Refund for cancelled order
+PASS  T004  Money not credited
+PASS  T005  Cancel my order
+PASS  T006  Broken stand
+PASS  T007  Screen cracked
+PASS  T008  Package not received
+PASS  T009  Return request
+PASS  T010  Send it back
+PASS  T011  Warranty question
+PASS  T012  Return window
+PASS  T013  Contact hours
+PASS  T014  Gift wrapping
+
+Mode: offline
+Total Tickets: 14
+Passed: 14
+Failed: 0 (of which request errors: 0)
+Category accuracy: 100%
+Accuracy: 100%

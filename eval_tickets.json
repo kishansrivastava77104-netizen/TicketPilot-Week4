@@ -1,0 +1,114 @@
+[
+  {
+    "ticket_id": "T001",
+    "subject": "Order delayed",
+    "body": "My order E567 is delayed. When will it arrive?",
+    "expected_category": "delayed_order",
+    "expected_policy": "shipping",
+    "expected_escalation": false
+  },
+  {
+    "ticket_id": "T002",
+    "subject": "Still waiting",
+    "body": "It has been two weeks and order B456 has not arrived yet.",
+    "expected_category": "delayed_order",
+    "expected_policy": "shipping",
+    "expected_escalation": false
+  },
+  {
+    "ticket_id": "T003",
+    "subject": "Refund for cancelled order",
+    "body": "Order F890 was cancelled. Please refund my payment.",
+    "expected_category": "refund_request",
+    "expected_policy": "refund",
+    "expected_escalation": true
+  },
+  {
+    "ticket_id": "T004",
+    "subject": "Money not credited",
+    "body": "I was charged for F890 but I want my money back.",
+    "expected_category": "refund_request",
+    "expected_policy": "refund",
+    "expected_escalation": true
+  },
+  {
+    "ticket_id": "T005",
+    "subject": "Cancel my order",
+    "body": "Please cancel order B456, I no longer need it.",
+    "expected_category": "cancellation_request",
+    "expected_policy": "cancellation",
+    "expected_escalation": false
+  },
+  {
+    "ticket_id": "T006",
+    "subject": "Broken stand",
+    "body": "The laptop stand from order D234 arrived broken. I want a refund.",
+    "expected_category": "damaged_product",
+    "expected_policy": "damaged",
+    "expected_escalation": true
+  },
+  {
+    "ticket_id": "T007",
+    "subject": "Screen cracked",
+    "body": "The smart watch in C789 came with a cracked screen.",
+    "expected_category": "damaged_product",
+    "expected_policy": "damaged",
+    "expected_escalation": true
+  },
+  {
+    "ticket_id": "T008",
+    "subject": "Package not received",
+    "body": "Tracking says D234 was delivered but I never got it.",
+    "expected_category": "missing_delivery",
+    "expected_policy": "missing_delivery",
+    "expected_escalation": true
+  },
+  {
+    "ticket_id": "T009",
+    "subject": "Return request",
+    "body": "I want to return the laptop stand from order D234.",
+    "expected_category": "return_request",
+    "expected_policy": "return",
+    "expected_escalation": false
+  },
+  {
+    "ticket_id": "T010",
+    "subject": "Send it back",
+    "body": "The stand (D234) does not fit my desk. Can I send it back?",
+    "expected_category": "return_request",
+    "expected_policy": "return",
+    "expected_escalation": false
+  },
+  {
+    "ticket_id": "T011",
+    "subject": "Warranty question",
+    "body": "What does the warranty cover on electronics?",
+    "expected_category": "policy_question",
+    "expected_policy": "warranty",
+    "expected_escalation": false
+  },
+  {
+    "ticket_id": "T012",
+    "subject": "Return window",
+    "body": "What is your return policy? How many days do I get?",
+    "expected_category": "policy_question",
+    "expected_policy": "return",
+    "expected_escalation": false
+  },
+  {
+    "ticket_id": "T013",
+    "subject": "Contact hours",
+    "body": "What are your support hours?",
+    "expected_category": "general_inquiry",
+    "expected_policy": null,
+    "expected_escalation": false
+  },
+  {
+    "ticket_id": "T014",
+    "subject": "Gift wrapping",
+    "body": "Do you sell gift cards or offer gift wrapping?",
+    "expected_category": "general_inquiry",
+    "expected_policy": null,
+    "expected_escalation": true
+  }
+]

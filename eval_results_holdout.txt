@@ -1,0 +1,13 @@
+FAIL  H001  Where's my keyboard  -> category general_inquiry != delayed_order; policy 'shipping' not retrieved; policy 'shipping' not cited; escalated=True, expected False
+FAIL  H002  Stop my order  -> category general_inquiry != cancellation_request; policy 'cancellation' not retrieved; policy 'cancellation' not cited; escalated=True, expected False
+FAIL  H003  Dead on arrival  -> category general_inquiry != damaged_product; policy 'damaged' not retrieved; policy 'damaged' not cited
+FAIL  H004  Exchange  -> category general_inquiry != return_request; policy 'return' not retrieved; policy 'return' not cited; escalated=True, expected False
+FAIL  H005  Refund timing  -> category refund_request != policy_question; escalated=True, expected False
+FAIL  H006  Lost parcel  -> category general_inquiry != missing_delivery; policy 'missing_delivery' not retrieved; policy 'missing_delivery' not cited
+
+Mode: offline
+Total Tickets: 6
+Passed: 0
+Failed: 6 (of which request errors: 0)
+Category accuracy: 0%
+Accuracy: 0%

@@ -1,0 +1,50 @@
+[
+  {
+    "ticket_id": "H001",
+    "subject": "Where's my keyboard",
+    "body": "B456 was supposed to be here by now, any update?",
+    "expected_category": "delayed_order",
+    "expected_policy": "shipping",
+    "expected_escalation": false
+  },
+  {
+    "ticket_id": "H002",
+    "subject": "Stop my order",
+    "body": "I changed my mind about B456, please don't ship it.",
+    "expected_category": "cancellation_request",
+    "expected_policy": "cancellation",
+    "expected_escalation": false
+  },
+  {
+    "ticket_id": "H003",
+    "subject": "Dead on arrival",
+    "body": "The earbuds in A123 won't turn on at all.",
+    "expected_category": "damaged_product",
+    "expected_policy": "damaged",
+    "expected_escalation": true
+  },
+  {
+    "ticket_id": "H004",
+    "subject": "Exchange",
+    "body": "Can I swap the stand from D234 for another one?",
+    "expected_category": "return_request",
+    "expected_policy": "return",
+    "expected_escalation": false
+  },
+  {
+    "ticket_id": "H005",
+    "subject": "Refund timing",
+    "body": "How long do refunds take to reach my card?",
+    "expected_category": "policy_question",
+    "expected_policy": "refund",
+    "expected_escalation": false
+  },
+  {
+    "ticket_id": "H006",
+    "subject": "Lost parcel",
+    "body": "Courier says D234 was dropped off, but there is nothing at my door.",
+    "expected_category": "missing_delivery",
+    "expected_policy": "missing_delivery",
+    "expected_escalation": true
+  }
+]
